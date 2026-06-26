@@ -1,0 +1,66 @@
+[
+  {
+    "kantin": "Kantin A",
+    "rating": 4,
+    "komentar": "bagus sekali",
+    "sentimen": "Netral",
+    "skor": 43,
+    "waktu": "2026-06-03 11:01"
+  },
+  {
+    "kantin": "Kantin B",
+    "rating": 4,
+    "komentar": "keren bgt",
+    "sentimen": "Netral",
+    "skor": 36,
+    "waktu": "2026-06-03 11:02"
+  },
+  {
+    "kantin": "Kantin A",
+    "rating": 2,
+    "komentar": "panas sekali kantinya kaish tambhkan kipas",
+    "sentimen": "Negatif",
+    "skor": 58,
+    "waktu": "2026-06-03 11:02"
+  },
+  {
+    "kantin": "Kantin B",
+    "rating": 3,
+    "komentar": "rata\" snacknya lembab semua",
+    "sentimen": "Negatif",
+    "skor": 51,
+    "waktu": "2026-06-03 11:02"
+  },
+  {
+    "kantin": "Kantin A",
+    "rating": 5,
+    "komentar": "Nyaman sekali suka 😘❤️",
+    "sentimen": "Positif",
+    "skor": 53,
+    "waktu": "2026-06-03 22:33"
+  },
+  {
+    "kantin": "Kantin A",
+    "rating": 5,
+    "komentar": "bagus",
+    "sentimen": "Positif",
+    "skor": 59,
+    "waktu": "2026-06-03 23:07"
+  },
+  {
+    "kantin": "Kantin A",
+    "rating": 4,
+    "komentar": "Bagusss",
+    "sentimen": "Netral",
+    "skor": 36,
+    "waktu": "2026-06-03 23:15"
+  },
+  {
+    "kantin": "Kantin A",
+    "rating": 3,
+    "komentar": "bagus",
+    "sentimen": "Positif",
+    "skor": 59,
+    "waktu": "2026-06-26 15:52"
+  }
+]
